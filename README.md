@@ -1,4 +1,4 @@
-<a href="https://2wood.cn/en"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.webp"><img src="./assets/hero-light.webp" alt="Woomoo Neo at a school desk. Make complex systems legible, then build things that hold up." width="100%"></picture></a>
+<a href="https://2wood.cn/en"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Woomou/Woomou/787b2bc7fff7bd2139c10b207b3e6ef5137d6e18/assets/hero-dark.webp"><img src="https://raw.githubusercontent.com/Woomou/Woomou/787b2bc7fff7bd2139c10b207b3e6ef5137d6e18/assets/hero-light.webp" alt="Woomoo Neo at a school desk. Make complex systems legible, then build things that hold up." width="100%"></picture></a>
 
 I work on complex systems, AI products and human–computer collaboration, and write about them in the open. 把复杂系统想清楚，并做成可验证的东西。
 
